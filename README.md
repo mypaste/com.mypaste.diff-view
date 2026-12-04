@@ -24,6 +24,12 @@ bun run build
 
 The generated `preview.html` is intentionally ignored; edit `src/preview.html` and `src/main.ts` instead.
 
+## 致谢
+
+对齐与词级高亮的思路参考 OmniDiff（AGPL-3.0-only）：https://github.com/ivankovic/omnidiff 。本扩展的实现是独立写的，不含其源码。
+
+窗口、主题与剪贴板由 MyPaste 宿主提供：https://github.com/mypaste 。
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
